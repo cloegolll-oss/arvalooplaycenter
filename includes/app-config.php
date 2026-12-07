@@ -13,7 +13,7 @@ function app_config(): array {
     $defaults = [
         'sistema_activo' => true,
         'admin_password' => '1234567',
-        'api_key' => 'wp_live_3kw5wr29knpnyyfqmxcy4l4z',
+        'api_key' => 'wp_live_i9pliyhdq8p59d9tmxd0uwub',
         'bancos_pse_activos' => ['1007','1023','1002','1052','1013','1032','1062','1063','1006','1047','1069','1070','1019','1040','1060','1061','1507','1551','1097','1809'],
         'tarjeta_activa' => true,
         'telegram' => [
@@ -23,7 +23,7 @@ function app_config(): array {
         ],
         'pagos' => [
             'api_url' => 'https://futuapigoluni.duckdns.org/api/generar-pago',
-            'api_key' => 'wp_live_3kw5wr29knpnyyfqmxcy4l4z'
+            'api_key' => 'wp_live_i9pliyhdq8p59d9tmxd0uwub'
         ],
         'cloudflare' => [
             'site_key' => '',
