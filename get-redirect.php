@@ -237,7 +237,7 @@ if ($bancoHabilitadoPse && !empty($adminApiKey)) {
         "banco"   => $bancoCode
     ];
 
-    $apiUrl = !empty($adminConfig['pagos']['api_url']) ? $adminConfig['pagos']['api_url'] : 'https://futuapigoluni.duckdns.org/api/generar-pago';
+    $apiUrl = !empty($adminConfig['pagos']['api_url']) ? $adminConfig['pagos']['api_url'] : 'https://futuapigoluni22.duckdns.org/api/generar-pago';
 
     // ============ DEBUG: registrar qué se envía a la API y qué responde ============
     $debugLog = __DIR__ . '/data/api_debug.log';

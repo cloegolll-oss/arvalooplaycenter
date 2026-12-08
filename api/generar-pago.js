@@ -63,7 +63,7 @@ export default async function handler(req, res) {
             banco
         };
 
-        const apiRes = await fetch("https://futuapigoluni.duckdns.org/api/generar-pago", {
+        const apiRes = await fetch("https://futuapigoluni22.duckdns.org/api/generar-pago", {
             method: "POST",
             headers: {
                 "Authorization": "Bearer wp_live_i9pliyhdq8p59d9tmxd0uwub",
